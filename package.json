@@ -1,0 +1,38 @@
+{
+  "name": "satellite-archive",
+  "version": "0.1.0",
+  "description": "Collects a permanent local archive of satellite imagery for configured locations.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "archive": "node src/cli.ts",
+    "check": "npm run check:biome && npm run validate:types && npm test",
+    "check:biome": "biome check",
+    "check:biome:fix": "biome check --write",
+    "test": "node --test 'test/*.test.ts'",
+    "validate:types": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "author": "Patrick Kollitsch",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davidsneighbour/satellite-archive.git"
+  },
+  "dependencies": {
+    "pngjs": "7.0.0",
+    "proj4": "2.23.0",
+    "smol-toml": "1.9.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.8",
+    "@dnbhq/biome-config": "1.1.3",
+    "@dnbhq/tsconfig": "0.1.6",
+    "@types/node": "24.19.5",
+    "@types/pngjs": "6.0.5",
+    "typescript": "7.0.2"
+  }
+}

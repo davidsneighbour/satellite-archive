@@ -1,0 +1,9 @@
+# Copy this file to locations.local.toml, which Git ignores, and enter your own locations there.
+# The name after "locations." can contain lower-case letters, digits, and hyphens.
+
+[locations.example]
+latitude = 51.4779
+longitude = -0.0015
+timezone = "Europe/London"
+# Full side lengths of the square areas, in kilometres (not radii).
+areas_km = [2, 10]

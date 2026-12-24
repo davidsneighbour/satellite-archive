@@ -1,0 +1,5 @@
+{
+  "extends": "@dnbhq/tsconfig/cli",
+  "compilerOptions": { "noEmit": true, "rootDir": "." },
+  "include": ["src/**/*.ts", "test/**/*.ts"]
+}

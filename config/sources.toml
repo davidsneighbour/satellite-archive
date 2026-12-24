@@ -1,0 +1,11 @@
+# Imagery sources. This file is public: do not put private data here.
+
+[sources.sentinel-2]
+enabled = true
+provider = "planetary-computer"
+collection = "sentinel-2-l2a"
+# Maximum side length of a rendered crop. A larger area becomes an overview with a lower resolution.
+# A change of this value gives areas above the limit a new grid identity, and thus new crops.
+max_render_px = 2048
+# Items per catalogue page.
+page_size = 100

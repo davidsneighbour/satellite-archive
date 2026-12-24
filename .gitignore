@@ -1,0 +1,11 @@
+node_modules/
+scratch/
+
+# Private configuration, imagery, metadata, and logs. These disclose the location.
+config/*.local.toml
+data/
+*.sqlite
+*.sqlite-*
+*.log
+.env
+.env.*
