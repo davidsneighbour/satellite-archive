@@ -1,0 +1,7 @@
+# Allow-list: private configuration, imagery, and notes can never enter the build context.
+*
+!package.json
+!package-lock.json
+!src/
+!config/sources.toml
+!config/locations.example.toml
